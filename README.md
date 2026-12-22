@@ -22,7 +22,7 @@ PassOP allows users to store, manage, and organize passwords using browser Local
 
 ## 🌐 Live Demo
 
-"https://passop.lighning.workers.dev" (https://passop.lighning.workers.dev)
+[https://passop.lighning.workers.dev](https://passop.lighning.workers.dev)
 
 ## 📌 Note
 
